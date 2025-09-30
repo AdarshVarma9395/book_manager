@@ -8,6 +8,7 @@ urlpatterns = [
     path('books/<str:pk>/', book, name='book-detail'),
     path('books/<str:pk>/update/', update_book, name='book-update'),
     path('books/<str:pk>/delete/', delete_book, name='book-delete'),
+    path("", all)
 ]
 
 
